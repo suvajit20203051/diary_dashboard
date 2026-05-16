@@ -29,3 +29,4 @@ A full-stack MERN application for managing dairy operations with Firebase authen
 
 - Server: `npm run dev` in server directory
 - Client: `npm run dev` in client directory
+# diary_dashboard
